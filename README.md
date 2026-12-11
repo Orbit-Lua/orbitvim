@@ -1,5 +1,8 @@
 # OrbitVim
 
+> [!IMPORTANT]
+> OrbitVim is archived. Its successor is [orbit.nvim](https://github.com/abnertu/orbit.nvim).
+
 Neovim configuration for programming, SQL and Markdown, with persistent language tooling on Linux and Windows.
 
 [![Validate](https://github.com/Orbit-Lua/orbitvim/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/Orbit-Lua/orbitvim/actions/workflows/validate.yml?query=branch%3Amain) [![Neovim](https://img.shields.io/badge/Neovim-0.12%2B-57A143?logo=neovim&logoColor=white)](https://neovim.io/)
